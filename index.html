@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasbih & Mantra Counter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Tasbih & Mantra Counter</h1>
+        </header>
+
+        <section class="counter-container">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="count-display">
+                <span id="count">0</span>
+            </div>
+            <div class="tasbih-display">
+                <p>Full Tasbihs: <span id="tasbih-count">0</span></p>
+                <p>Spiritual Goals: <span id="goal-count">0</span> / <span id="goal-target">10</span></p>
+            </div>
+            <div class="goal-setter">
+                <input type="number" id="goal-input" placeholder="Set new goal" aria-label="Set new spiritual goal">
+                <button id="set-goal-btn" title="Set a new goal">Set Goal</button>
+            </div>
+            <div class="button-container">
+                <button id="increment-btn" title="Increment the count">Count</button>
+                <button id="reset-btn" title="Reset the counter">Reset</button>
+                <button id="history-btn" title="View your tasbih history">History</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="history-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" title="Close this window">&times;</span>
+            <h2>Tasbih History</h2>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <audio id="click-sound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
